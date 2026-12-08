@@ -7,7 +7,7 @@ from PIL import Image
 
 R = json.load(open("resultados/resultados.json", encoding="utf-8"))
 AZUL, CINZA = RGBColor(0x1F, 0x3A, 0x5F), RGBColor(0x40, 0x40, 0x40)
-NOMES = "Arthur Soares Marques e [Nome do(a) colega]"
+NOMES = "Arthur Soares Marques e Guilherme Lirio Miranda"
 LINK = "[INSERIR LINK DO VÍDEO]"
 
 prs = Presentation()

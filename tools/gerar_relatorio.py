@@ -8,7 +8,7 @@ from reportlab.lib.enums import TA_JUSTIFY, TA_CENTER
 from reportlab.platypus import (SimpleDocTemplate, Paragraph, Spacer, Image, Table,
                                 TableStyle, PageBreak, Preformatted)
 
-NOMES = "Arthur Soares Marques e [Nome do(a) colega]"
+NOMES = "Arthur Soares Marques e Guilherme Lirio Miranda"
 LINK_VIDEO = "[INSERIR LINK DO VÍDEO - YouTube Não Listado ou Google Drive]"
 
 R = json.load(open("resultados/resultados.json", encoding="utf-8"))

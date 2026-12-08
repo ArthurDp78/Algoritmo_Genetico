@@ -35,6 +35,5 @@ Para regenerar relatório e slides: `pip install reportlab python-pptx pillow` e
 
 ## Pendências antes da entrega
 
-- Preencher o nome do(a) segundo(a) integrante em `tools/gerar_relatorio.py` e `tools/gerar_slides.py` e regenerar.
 - Gravar o vídeo (ver `roteiro_video.md`), hospedar (YouTube Não Listado / Drive) e colocar o link na capa do relatório e no slide inicial.
 - Compactar tudo como `nome1_nome2.zip`.
